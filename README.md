@@ -26,3 +26,6 @@ The goal of this project is to understand:
 - Verify transactions after payment
 - Store transaction records
 - Basic error handling
+
+## Credit
+Interface was designed using Lovable.
